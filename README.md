@@ -12,6 +12,7 @@
 [![Downloads](https://img.shields.io/github/downloads/TekRantGaming/Trials-ReVolution-Collection/total?style=flat-square&color=2a8ff2&labelColor=101012)](https://github.com/TekRantGaming/Trials-ReVolution-Collection/releases)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-5b7a8c?style=flat-square&labelColor=101012)
 ![Games](https://img.shields.io/badge/games-3-f06a12?style=flat-square&labelColor=101012)
+[![Licence](https://img.shields.io/badge/licence-GPL%203.0-6b3a4a?style=flat-square&labelColor=101012)](LICENSE)
 
 <br>
 
@@ -271,6 +272,15 @@ Please open an [issue](https://github.com/TekRantGaming/Trials-ReVolution-Collec
 See [BUILDING.md](BUILDING.md). The game code is generated from each game's own `default.xex`, so building a game needs your own copy too.
 
 </details>
+
+## License
+
+The port's own source code is licensed under the [**GNU General Public License version 3**](LICENSE) (GPL 3.0 only).
+
+- **Additional permission** (section 7 of the GPL): you may combine this code with the games' recompiled code and the ReXGlue SDK, and share the result, even though they are under other licences. The GPL still applies to the port's own code.
+- The games' data, the recompiled code made from the games' executables and the ReXGlue SDK are not part of this repository and are not covered by this licence.
+- Third party code keeps its own licence: the [TRG Launcher](https://github.com/TekRantGaming/trg-launcher) (in `third_party/trg-launcher`), and the notices of everything the release is built from come with the download, in the `licenses` folders.
+- What comes from [Trials HD Recompiled](https://github.com/snufflyyy/trials-hd-recompiled) by snufflyyy is under its MIT licence, and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) lists every project the collection is built from with its licence.
 
 ## Credits
 
